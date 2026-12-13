@@ -1,0 +1,433 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// 445px x 950px
+
+
+@font-face {
+    font-family: "SpaceMono";
+    src: url("./fonts 1/SpaceMono-Bold.ttf") format("truetype");
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: "NovaSquare";
+    src: url("./fonts 1/NovaSquare-Regular.ttf") format("truetype");
+    font-weight: 100;
+}
+
+@font-face {
+    font-family: "Orbitron";
+    src: url("./Orbitron-VariableFont_wght.ttf") format("truetype");
+    font-weight: 400 ;
+    font-style: normal;
+}
+
+
+$color:black;
+$bg-color:black;
+$color2:#D2FB9F;
+
+
+
+
+
+
+header{
+    background-color: $color;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px;
+    font-size: 16px;
+    font-weight: 100;
+    border-bottom:  0.2px solid $color2;
+
+    font-family: "SpaceMono", monospace;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    
+    
+
+    .vexelforge{
+        color: $color2;
+        text-decoration: none;
+        &:hover {
+        text-decoration: underline;
+        }
+    }
+
+    ul{
+        gap: 45px;
+        list-style: none;
+        display: none;
+        
+
+        
+        a{
+            text-decoration: none;
+            color: $color2;
+
+                &:hover{
+                    text-decoration: underline;
+                }
+        }
+    }
+
+
+    
+    .nav-bar{
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+
+        div{
+            width: 20px;
+            height: 2px;
+            background-color: $color2;
+        }
+    }
+}
+
+
+
+.form {
+    position: relative;
+    overflow: hidden;
+    padding: 95px 6% 50px;
+    background-color: $bg-color;
+    img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        z-index: 0;
+    }
+    h1 {
+        position: relative;
+        z-index: 1;
+        font-family: "SpaceMono", monospace;
+        font-weight: 400;
+        font-size: 28px;
+        line-height: 1.2;
+        color: $color2;
+        margin-bottom: 14px;
+    }
+    p {
+        position: relative;
+        z-index: 1;
+        font-family: "SpaceMono", monospace;
+        font-size: 15px;
+        line-height: 1.45;
+        color: $color2;
+        margin-bottom: 32px;
+    }
+    form {
+        position: relative;
+        z-index: 1;
+        background-color: whitesmoke;
+        width: 100%;
+        margin: 0 auto;
+        padding: 30px 22px;
+        border-top: 5px solid $color;
+        border-bottom: 5px solid $color;
+        border-radius: 4px;
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+        font-family: "SpaceMono", monospace;
+        input {
+            outline: none;
+        }
+        label {
+            border: 1px solid $color;
+            border-radius: 2px;
+            padding: 4px 8px;
+            width: fit-content;
+            font-size: 18px;
+            color: $color;
+        }
+        .group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            input[type="text"] {
+                width: 100%;
+                border: none;
+                border-bottom: 1px solid $color;
+                background-color: transparent;
+                padding: 10px 2px;
+                font-family: "SpaceMono", monospace;
+                font-size: 14px;
+                color: $color;
+                &:focus {
+                    border-bottom: 0.5px solid $color;
+                }
+            }
+            &:last-of-type {  //It targets the last .group block so it gets taller space than the other text inputs.
+                input[type="text"] {
+                    padding-bottom: 65px;
+                }
+            }
+        }
+        .gender {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+            padding-top: 6px;
+            .option {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                cursor: pointer;
+                input[type="radio"] {
+                    width: 16px;
+                    height: 16px;
+                    accent-color: $color;
+                    cursor: pointer;
+                }
+                label {
+                    border: none;
+                    padding: 0;
+                    font-size: 15px;
+                    color: $color;
+                    cursor: pointer;
+                }
+            }
+        }
+        input[type="submit"] {
+            margin-top: 6px;
+            width: 100%;
+            padding: 16px 20px;
+            background-color: $color;
+            color: whitesmoke;
+            border: none;
+            border-radius: 2px;
+            font-family: "SpaceMono", monospace;
+            font-size: 16px;
+            cursor: pointer;
+            &:hover {
+                opacity: 0.9;
+            }
+        }
+    }
+}
+
+
+
+  
+footer {
+    background-color: black;
+    padding: 35px 18px;
+    font-family: "SpaceMono", monospace;
+    color: whitesmoke;
+    font-size: 11px;
+
+    a {
+        color: $color2;
+        text-decoration: underline;
+    }
+
+
+    .homepg{
+        color: $color2;
+        text-decoration: none;
+        font-family: "SpaceMono", monospace;
+        font-weight: 100;
+        font-size: 17px;
+
+        &:hover {
+        text-decoration: underline;
+        }
+    }
+
+
+    .one {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 25px;
+
+        .tel {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .socials {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            margin-right: 18px;
+        }
+    }
+
+
+    .terms {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        margin-bottom: 23px;
+    }
+
+
+    .copyright{
+        font-size: 10px;
+
+        p {
+            margin: 0;
+        }
+    }
+}
+
+
+
+
+
+
+@media (min-width: 1024px) {
+
+    header{
+        padding: 22px 6%;
+        font-size: 15px;
+
+        .vexelforge {
+            font-size: 20px;
+            letter-spacing: 2px;
+        }
+
+        ul {
+            display: flex;
+            align-items: center;
+            gap: 45px;
+
+            a {
+                font-size: 13px;
+                letter-spacing: 2px;
+            }
+        }
+
+
+        .nav-bar {
+            display: none;
+        }
+    }
+
+    .form {
+        padding: 120px 6% 80px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        h1 {
+            width: 100%;
+            max-width: 720px;
+            font-size: 46px;
+            margin-bottom: 16px;
+        }
+
+        p {
+            width: 100%;
+            max-width: 720px;
+            font-size: 17px;
+            margin-bottom: 42px;
+        }
+
+        form {
+            width: 100%;
+            max-width: 720px;
+            margin: 0;
+            padding: 44px 40px;
+            gap: 26px;
+
+            label {
+                font-size: 18px;
+            }
+
+            .group {
+                gap: 12px;
+
+                input[type="text"] {
+                    font-size: 15px;
+                    padding: 12px 4px;
+
+                    &:focus {
+                        border-bottom: 1px solid $color;
+                    }
+                }
+
+                &:last-of-type {
+                    input[type="text"] {
+                        padding-bottom: 85px;
+                    }
+                }
+            }
+
+            .gender {
+                gap: 36px;
+
+                .option {
+                    label {
+                        font-size: 16px;
+                    }
+                }
+            }
+
+            input[type="submit"] {
+                padding: 18px 24px;
+                font-size: 17px;
+            }
+        }
+    }
+
+    footer {
+        padding: 55px 7%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+
+        .homepg {
+            display: block;
+            width: 100%;
+            font-size: 20px;
+            margin-bottom: 40px;
+        }
+
+        .one {
+            width: 60%;
+            justify-content: flex-start;
+            gap: 150px;
+            margin-bottom: 35px;
+
+            .tel {
+                gap: 10px;
+            }
+
+            .socials {
+                gap: 10px;
+                margin: 0;
+            }
+        }
+
+        .terms {
+            width: 25%;
+            gap: 10px;
+        }
+
+        .copyright {
+            width: 100%;
+            margin-top: 25px;
+            font-size: 12px;
+        }
+    }
+}

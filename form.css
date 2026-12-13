@@ -1,0 +1,351 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "SpaceMono";
+  src: url("./fonts 1/SpaceMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+@font-face {
+  font-family: "NovaSquare";
+  src: url("./fonts 1/NovaSquare-Regular.ttf") format("truetype");
+  font-weight: 100;
+}
+@font-face {
+  font-family: "Orbitron";
+  src: url("./Orbitron-VariableFont_wght.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+header {
+  background-color: black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  font-size: 16px;
+  font-weight: 100;
+  border-bottom: 0.2px solid #D2FB9F;
+  font-family: "SpaceMono", monospace;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+}
+header .vexelforge {
+  color: #D2FB9F;
+  text-decoration: none;
+}
+header .vexelforge:hover {
+  text-decoration: underline;
+}
+header ul {
+  gap: 45px;
+  list-style: none;
+  display: none;
+}
+header ul a {
+  text-decoration: none;
+  color: #D2FB9F;
+}
+header ul a:hover {
+  text-decoration: underline;
+}
+header .nav-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+header .nav-bar div {
+  width: 20px;
+  height: 2px;
+  background-color: #D2FB9F;
+}
+
+.form {
+  position: relative;
+  overflow: hidden;
+  padding: 95px 6% 50px;
+  background-color: black;
+}
+.form img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+  z-index: 0;
+}
+.form h1 {
+  position: relative;
+  z-index: 1;
+  font-family: "SpaceMono", monospace;
+  font-weight: 400;
+  font-size: 28px;
+  line-height: 1.2;
+  color: #D2FB9F;
+  margin-bottom: 14px;
+}
+.form p {
+  position: relative;
+  z-index: 1;
+  font-family: "SpaceMono", monospace;
+  font-size: 15px;
+  line-height: 1.45;
+  color: #D2FB9F;
+  margin-bottom: 32px;
+}
+.form form {
+  position: relative;
+  z-index: 1;
+  background-color: whitesmoke;
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px 22px;
+  border-top: 5px solid black;
+  border-bottom: 5px solid black;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  font-family: "SpaceMono", monospace;
+}
+.form form input {
+  outline: none;
+}
+.form form label {
+  border: 1px solid black;
+  border-radius: 2px;
+  padding: 4px 8px;
+  width: -moz-fit-content;
+  width: fit-content;
+  font-size: 18px;
+  color: black;
+}
+.form form .group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.form form .group input[type=text] {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid black;
+  background-color: transparent;
+  padding: 10px 2px;
+  font-family: "SpaceMono", monospace;
+  font-size: 14px;
+  color: black;
+}
+.form form .group input[type=text]:focus {
+  border-bottom: 0.5px solid black;
+}
+.form form .group:last-of-type input[type=text] {
+  padding-bottom: 65px;
+}
+.form form .gender {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding-top: 6px;
+}
+.form form .gender .option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+.form form .gender .option input[type=radio] {
+  width: 16px;
+  height: 16px;
+  accent-color: black;
+  cursor: pointer;
+}
+.form form .gender .option label {
+  border: none;
+  padding: 0;
+  font-size: 15px;
+  color: black;
+  cursor: pointer;
+}
+.form form input[type=submit] {
+  margin-top: 6px;
+  width: 100%;
+  padding: 16px 20px;
+  background-color: black;
+  color: whitesmoke;
+  border: none;
+  border-radius: 2px;
+  font-family: "SpaceMono", monospace;
+  font-size: 16px;
+  cursor: pointer;
+}
+.form form input[type=submit]:hover {
+  opacity: 0.9;
+}
+
+footer {
+  background-color: black;
+  padding: 35px 18px;
+  font-family: "SpaceMono", monospace;
+  color: whitesmoke;
+  font-size: 11px;
+}
+footer a {
+  color: #D2FB9F;
+  text-decoration: underline;
+}
+footer .homepg {
+  color: #D2FB9F;
+  text-decoration: none;
+  font-family: "SpaceMono", monospace;
+  font-weight: 100;
+  font-size: 17px;
+}
+footer .homepg:hover {
+  text-decoration: underline;
+}
+footer .one {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+footer .one .tel {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+footer .one .socials {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-right: 18px;
+}
+footer .terms {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 23px;
+}
+footer .copyright {
+  font-size: 10px;
+}
+footer .copyright p {
+  margin: 0;
+}
+
+@media (min-width: 1024px) {
+  header {
+    padding: 22px 6%;
+    font-size: 15px;
+  }
+  header .vexelforge {
+    font-size: 20px;
+    letter-spacing: 2px;
+  }
+  header ul {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+  }
+  header ul a {
+    font-size: 13px;
+    letter-spacing: 2px;
+  }
+  header .nav-bar {
+    display: none;
+  }
+  .form {
+    padding: 120px 6% 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .form h1 {
+    width: 100%;
+    max-width: 720px;
+    font-size: 46px;
+    margin-bottom: 16px;
+  }
+  .form p {
+    width: 100%;
+    max-width: 720px;
+    font-size: 17px;
+    margin-bottom: 42px;
+  }
+  .form form {
+    width: 100%;
+    max-width: 720px;
+    margin: 0;
+    padding: 44px 40px;
+    gap: 26px;
+  }
+  .form form label {
+    font-size: 18px;
+  }
+  .form form .group {
+    gap: 12px;
+  }
+  .form form .group input[type=text] {
+    font-size: 15px;
+    padding: 12px 4px;
+  }
+  .form form .group input[type=text]:focus {
+    border-bottom: 1px solid black;
+  }
+  .form form .group:last-of-type input[type=text] {
+    padding-bottom: 85px;
+  }
+  .form form .gender {
+    gap: 36px;
+  }
+  .form form .gender .option label {
+    font-size: 16px;
+  }
+  .form form input[type=submit] {
+    padding: 18px 24px;
+    font-size: 17px;
+  }
+  footer {
+    padding: 55px 7%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  footer .homepg {
+    display: block;
+    width: 100%;
+    font-size: 20px;
+    margin-bottom: 40px;
+  }
+  footer .one {
+    width: 60%;
+    justify-content: flex-start;
+    gap: 150px;
+    margin-bottom: 35px;
+  }
+  footer .one .tel {
+    gap: 10px;
+  }
+  footer .one .socials {
+    gap: 10px;
+    margin: 0;
+  }
+  footer .terms {
+    width: 25%;
+    gap: 10px;
+  }
+  footer .copyright {
+    width: 100%;
+    margin-top: 25px;
+    font-size: 12px;
+  }
+}/*# sourceMappingURL=form.css.map */
